@@ -26,4 +26,4 @@ Mesh
 ![https://github.com/truongd8593/euler2D-kfvs-Fortran2003/blob/master/c31_mesh.png](https://github.com/truongd8593/euler2D-kfvs-Fortran2003/blob/master/c31_mesh.png)
 
 Contour of pressure (on going result)
-![https://github.com/truongd8593/euler2D-kfvs-Fortran2003/blob/master/c31_ongoing.png](https://github.com/truongd8593/euler2D-kfvs-Fortran2003/blob/master/c31_ongoing.png)
+![https://github.com/truongd8593/euler2D-kfvs-Fortran2003/blob/master/c31_pressure.png](https://github.com/truongd8593/euler2D-kfvs-Fortran2003/blob/master/c31_pressure.png)
