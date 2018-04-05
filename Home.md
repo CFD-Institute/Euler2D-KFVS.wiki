@@ -20,6 +20,9 @@ Contour of velocity magnitude
 
 ![https://github.com/truongd8593/euler2D-kfvs-Fortran2003/blob/master/velocity_magnitude_zoom_in.png](https://github.com/truongd8593/euler2D-kfvs-Fortran2003/blob/master/velocity_magnitude_zoom_in.png)
 
+Interpolated velocity contour using Paraview:
+![https://github.com/truongd8593/euler2D-kfvs-Fortran2003/blob/master/velocity_magnitude_interpolated.png](https://github.com/truongd8593/euler2D-kfvs-Fortran2003/blob/master/velocity_magnitude_interpolated.png)
+
 C31 multi-element airfoil:
 
 Mesh
@@ -27,5 +30,8 @@ Mesh
 
 Contour of pressure (on going result)
 ![https://github.com/truongd8593/euler2D-kfvs-Fortran2003/blob/master/c31_pressure.png](https://github.com/truongd8593/euler2D-kfvs-Fortran2003/blob/master/c31_pressure.png)
+
+Interpolated contour:
+![https://github.com/truongd8593/euler2D-kfvs-Fortran2003/blob/master/c31_pressure_interpolated.png](https://github.com/truongd8593/euler2D-kfvs-Fortran2003/blob/master/c31_pressure_interpolated.png)
 
 [Animation](https://www.youtube.com/watch?v=u4PXzopvaj0)
