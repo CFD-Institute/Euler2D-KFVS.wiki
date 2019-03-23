@@ -23,6 +23,8 @@ Contour of velocity magnitude
 Interpolated velocity contour using Paraview:
 ![https://github.com/truongd8593/euler2D-kfvs-Fortran2003/blob/master/velocity_magnitude_interpolated.png](https://github.com/truongd8593/euler2D-kfvs-Fortran2003/blob/master/velocity_magnitude_interpolated.png)
 
+[Animation of flow over NACA 0012 at Mach number = 1.2](https://youtu.be/_FpC-neZsiA)
+
 C31 multi-element airfoil:
 
 Mesh
